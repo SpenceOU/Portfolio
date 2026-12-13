@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spencer Utomi | Software Developer</title>
+    <meta name="description" content="Spencer Utomi: Computer Science student building secure, tested web applications. Projects, skills, resume, and contact." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#top" class="brand">Spencer Utomi</a>
+        <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">☰</button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="assets/Spencer_Utomi_Resume_SWE.pdf" class="nav-cta" target="_blank" rel="noopener">Resume</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <!-- Hero -->
+      <section class="hero" id="top">
+        <p class="eyebrow">Computer Science &amp; Software Development · Villa Maria College</p>
+        <h1>I build secure, tested web apps, and I think like the person trying to break them.</h1>
+        <p class="hero-sub">
+          Student developer working toward cybersecurity, founder of the streetwear brand Different Saints,
+          and team captain. Graduating May 2027 and looking for a software engineering or security internship.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="assets/Spencer_Utomi_Resume_SWE.pdf" class="btn btn-secondary" target="_blank" rel="noopener">Download Resume (PDF)</a>
+        </div>
+        <ul class="hero-links">
+          <li><a href="https://github.com/SpenceOU" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://linkedin.com/in/spencerutomi" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="mailto:Spencer.Oge.Utomi@gmail.com">Email</a></li>
+        </ul>
+      </section>
+
+      <!-- About -->
+      <section class="section" id="about">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              I'm a Computer Science and Software Development student at Villa Maria College in Buffalo, NY.
+              My depth is software development: React and JavaScript on the frontend, and Python, Java, and Flask on the backend.
+              My goal is cybersecurity, so I build with security in mind from the first line, backed by coursework in
+              ethical hacking, digital forensics, and network security.
+            </p>
+            <p>
+              Outside the classroom I run <strong>Different Saints</strong>, my own streetwear brand, which taught me to connect
+              technical work to real business needs. I also captain the Villa Maria men's basketball team and coach 17U youth
+              basketball, so leading under pressure and explaining complex ideas simply are part of my day-to-day.
+            </p>
+          </div>
+          <ul class="facts">
+            <li><span>Based in</span>Buffalo, NY</li>
+            <li><span>Graduating</span>May 2027 · B.S. CS &amp; Software Dev</li>
+            <li><span>Focus</span>Secure web development → cybersecurity</li>
+            <li><span>Certifications</span>Google Cybersecurity (in progress), Anthropic AI Fluency</li>
+            <li><span>Looking for</span>Internships · Summer 2027</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section class="section" id="skills">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3>Languages</h3>
+            <ul class="chips"><li>JavaScript</li><li>Python</li><li>Java</li><li>HTML</li><li>CSS</li><li>SQL</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Frameworks &amp; Libraries</h3>
+            <ul class="chips"><li>React</li><li>React Router</li><li>Context API</li><li>Flask</li><li>REST APIs</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Testing &amp; Quality</h3>
+            <ul class="chips"><li>Vitest</li><li>React Testing Library</li><li>ESLint</li><li>Code Coverage</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Tools &amp; DevOps</h3>
+            <ul class="chips"><li>Git</li><li>GitHub</li><li>Vite</li><li>Vercel</li><li>Docker</li><li>Linux CLI</li><li>SQLite</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Security</h3>
+            <ul class="chips"><li>JWT Auth</li><li>XSS Prevention</li><li>CSRF Tokens</li><li>Content Security Policy</li><li>Ethical Hacking</li><li>Digital Forensics</li><li>Network Security</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Leadership</h3>
+            <ul class="chips"><li>Team Captain</li><li>Technical Training</li><li>Mentorship</li><li>Founder</li></ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section class="section" id="projects">
+        <h2 class="section-title">Projects</h2>
+
+        <!-- Featured project -->
+        <article class="featured">
+          <div class="featured-head">
+            <p class="tag">Featured · Final Project · December 2026</p>
+            <h3>Different Saints Storefront</h3>
+            <p class="lede">
+              A secure, fully tested React storefront for my streetwear brand, built on live Shopify product data
+              and deployed to production.
+            </p>
+            <div class="project-links">
+              <a href="https://final-project-different-saints.vercel.app/" class="btn btn-primary" target="_blank" rel="noopener">Live Demo</a>
+              <a href="https://github.com/SpenceOU/Final-Project-Different-Saints" class="btn btn-secondary" target="_blank" rel="noopener">GitHub Repo &amp; README</a>
+            </div>
+          </div>
+
+          <figure class="gallery-main">
+            <img id="gallery-image" src="assets/ds-home.jpg" alt="Different Saints home page with looping brand video" width="1280" height="800" />
+            <figcaption id="gallery-caption">Home page with a looping brand video</figcaption>
+          </figure>
+          <div class="gallery-thumbs" role="list" aria-label="Project screenshots">
+            <button class="thumb active" role="listitem" data-src="assets/ds-home.jpg" data-caption="Home page with a looping brand video" aria-label="Show home page screenshot"><img src="assets/ds-home.jpg" alt="" width="1280" height="800" /></button>
+            <button class="thumb" role="listitem" data-src="assets/ds-product.jpg" data-caption="Product page: photos change with the selected color" aria-label="Show product page screenshot"><img src="assets/ds-product.jpg" alt="" width="1280" height="800" /></button>
+            <button class="thumb" role="listitem" data-src="assets/ds-checkout.jpg" data-caption="Protected checkout with validation and CSRF protection" aria-label="Show checkout screenshot"><img src="assets/ds-checkout.jpg" alt="" width="1280" height="800" /></button>
+            <button class="thumb" role="listitem" data-src="assets/ds-account.jpg" data-caption="Protected account page with order history" aria-label="Show account page screenshot"><img src="assets/ds-account.jpg" alt="" width="1280" height="800" /></button>
+          </div>
+
+          <div class="featured-body">
+            <div class="description">
+              <h4>About the project</h4>
+              <p>
+                Different Saints Storefront is where the three sides of my skill stack meet. My depth is software development,
+                my breadth comes from running Different Saints, my own streetwear brand, and my career goal is cybersecurity.
+                Instead of building a generic class project, I built the store my brand actually needs.
+              </p>
+              <p>
+                The site is a React single-page app that pulls live product data from my Shopify store, so new drops show up
+                automatically. Shoppers can filter the catalog, pick colors and sizes, switch between four currencies, and check out.
+                Because I run the business, I made decisions a customer would notice: a looping brand video on the home page,
+                product photos that change with the selected color, and a cart that survives a refresh.
+              </p>
+              <p>
+                The security work is where my cybersecurity interest shows. I built JWT login with protected checkout and account
+                pages, salted password hashing, automatic logout when a session expires, CSRF tokens on every form, input sanitizing
+                against XSS, and a Content Security Policy on the live site. I also documented the limits honestly: in production,
+                the signing key would live on a server, not in the browser.
+              </p>
+              <p>
+                The app is backed by 95 automated tests at about 99% coverage, including tests that tamper with tokens and try to
+                inject scripts. For an interviewer, this project shows I can ship a complete, tested product end to end, think like
+                an attacker while I build, and connect technical work to real business needs.
+              </p>
+            </div>
+
+            <aside class="details">
+              <h4>Tech stack</h4>
+              <ul class="chips"><li>React 19</li><li>React Router</li><li>Context API</li><li>Vite</li><li>Vitest</li><li>React Testing Library</li><li>Web Crypto API</li><li>Shopify JSON API</li><li>Vercel</li></ul>
+
+              <h4>My contributions</h4>
+              <ul class="plain">
+                <li>Designed and built all 9 routes, including 2 protected ones</li>
+                <li>Built auth, cart, and currency state with React Context</li>
+                <li>Integrated 2 external APIs with timeouts, caching, and fallbacks</li>
+                <li>Wrote 95 tests and configured security headers for deployment</li>
+              </ul>
+
+              <h4>Challenges I overcame</h4>
+              <ul class="plain">
+                <li><strong>Unreliable data:</strong> if Shopify is slow or down, the store times out after 8 seconds, shows sample products, and tells the shopper instead of breaking.</li>
+                <li><strong>CORS:</strong> the browser couldn't call my store directly, so I routed requests through a Vite proxy locally and a Vercel rewrite in production.</li>
+                <li><strong>Public env vars:</strong> Vercel flagged that <code>VITE_</code> variables ship to the browser, so I kept real secrets out of them and documented the backend approach.</li>
+              </ul>
+            </aside>
+          </div>
+        </article>
+
+        <!-- Other projects -->
+        <div class="project-grid">
+          <article class="card">
+            <p class="tag">React · Authentication</p>
+            <h3>Securing NewsReader</h3>
+            <p>
+              Added mock-JWT login, role-based access control, and protected routes to a news app, with per-user saved
+              articles and an admin-only dashboard.
+            </p>
+            <ul class="chips small"><li>React</li><li>Context API</li><li>Protected Routes</li><li>RBAC</li></ul>
+            <a href="https://github.com/SpenceOU/Assignment-9-Securing-NewsReader" class="card-link" target="_blank" rel="noopener">View on GitHub →</a>
+          </article>
+
+          <article class="card">
+            <p class="tag">React · External API</p>
+            <h3>MovieShelf Watchlists</h3>
+            <p>
+              Movie search app on the TMDB API with debounced search, loading and error states, favorites, and a watchlist
+              shared across pages with React Context.
+            </p>
+            <ul class="chips small"><li>React</li><li>TMDB API</li><li>Context API</li><li>localStorage</li></ul>
+            <a href="https://github.com/SpenceOU/Assignment-7-Managing-Your-Watchlists" class="card-link" target="_blank" rel="noopener">View on GitHub →</a>
+          </article>
+
+          <article class="card">
+            <p class="tag">React · Testing · Deployment</p>
+            <h3>ComponentCorner Store</h3>
+            <p>
+              Component-based storefront with reusable props-driven components, 19 unit tests that caught a real layout bug,
+              and a production deployment on Vercel.
+            </p>
+            <ul class="chips small"><li>React</li><li>Vitest</li><li>Vercel</li></ul>
+            <div class="card-links">
+              <a href="https://assignment-5-component-corner-testi-liart.vercel.app/" class="card-link" target="_blank" rel="noopener">Live Demo →</a>
+              <a href="https://github.com/SpenceOU/Assignment-5-ComponentCorner-Testing-and-Deployment" class="card-link" target="_blank" rel="noopener">GitHub →</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <p class="tag">Python · Backend · In Development</p>
+            <h3>Brand Content Intelligence API</h3>
+            <p>
+              Backend API that collects and surfaces social media performance data for my brand, with a schema covering
+              Posts, Metrics, Trends, and Audience Segments.
+            </p>
+            <ul class="chips small"><li>Python</li><li>Flask</li><li>REST</li><li>SQLite</li></ul>
+            <a href="https://github.com/SpenceOU" class="card-link" target="_blank" rel="noopener">Follow on GitHub →</a>
+          </article>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="section contact" id="contact">
+        <h2 class="section-title">Let's Connect</h2>
+        <p>I'm looking for software engineering and cybersecurity internships for Summer 2027. The fastest way to reach me is email.</p>
+        <div class="contact-links">
+          <a href="mailto:Spencer.Oge.Utomi@gmail.com" class="btn btn-primary">Spencer.Oge.Utomi@gmail.com</a>
+          <a href="https://linkedin.com/in/spencerutomi" class="btn btn-secondary" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/SpenceOU" class="btn btn-secondary" target="_blank" rel="noopener">GitHub</a>
+          <a href="assets/Spencer_Utomi_Resume_SWE.pdf" class="btn btn-secondary" target="_blank" rel="noopener">Resume (PDF)</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© <span id="year">2026</span> Spencer Utomi · Built with HTML, CSS, and JavaScript · Hosted on Vercel</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
