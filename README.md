@@ -11,6 +11,7 @@ Personal portfolio site showing my projects, technical skills, resume, and conta
 - **Projects:** featured Different Saints Storefront (screenshots, live demo, GitHub, full write-up), plus NewsReader, MovieShelf, ComponentCorner, and the Brand Content Intelligence API
 - **Resume:** downloadable PDF in `assets/`
 - **Contact:** email, LinkedIn, and GitHub
+- **Future Planning:** a separate page (`future-planning.html`) with my Google Cybersecurity Certificate plan, what it unlocks, and a one-page timeline
 
 ## Built with
 
